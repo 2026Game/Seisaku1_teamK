@@ -1,0 +1,561 @@
+fileFormatVersion: 2
+guid: 0ffb3c0047d2b06488f9e7b3798f1873
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8490147948562169747
+    second: House2SnowNew_0
+  - first:
+      213: 4516044150611127087
+    second: House2SnowNew_1
+  - first:
+      213: -8226359014841697891
+    second: House2SnowNew_2
+  - first:
+      213: 1239317532988374188
+    second: House2SnowNew_3
+  - first:
+      213: -6122824344765213319
+    second: House2SnowNew_4
+  - first:
+      213: 7621706398239235812
+    second: House2SnowNew_5
+  - first:
+      213: 7695642384823424702
+    second: House2SnowNew_6
+  - first:
+      213: 9215346618687382787
+    second: House2SnowNew_7
+  - first:
+      213: 8776095780362680148
+    second: House2SnowNew_8
+  - first:
+      213: -3941077948485670207
+    second: House2SnowNew_9
+  - first:
+      213: -693903443331368209
+    second: House2SnowNew_10
+  - first:
+      213: 2050606664402961488
+    second: House2SnowNew_11
+  - first:
+      213: 5173331573954290549
+    second: House2SnowNew_12
+  - first:
+      213: 5289491373911106790
+    second: House2SnowNew_13
+  - first:
+      213: -6803366178443437590
+    second: House2SnowNew_14
+  - first:
+      213: -4172891899145595523
+    second: House2SnowNew_15
+  - first:
+      213: 1244922503473859618
+    second: House2SnowNew_16
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: House2SnowNew_0
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 893
+        width: 83
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d60c07b6c6fec2a80800000000000000
+      internalID: -8490147948562169747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: House2SnowNew_1
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 968
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2b282b5a363cae30800000000000000
+      internalID: 4516044150611127087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: House2SnowNew_2
+      rect:
+        serializedVersion: 2
+        x: 1034
+        y: 950
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d993785af0a16dd80800000000000000
+      internalID: -8226359014841697891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: House2SnowNew_3
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 950
+        width: 36
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cac7fa5eab0f23110800000000000000
+      internalID: 1239317532988374188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: House2SnowNew_4
+      rect:
+        serializedVersion: 2
+        x: 1246
+        y: 950
+        width: 30
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 975d724d2bb570ba0800000000000000
+      internalID: -6122824344765213319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: House2SnowNew_5
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 0
+        width: 1417
+        height: 964
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ee1f51769db5c960800000000000000
+      internalID: 7621706398239235812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: House2SnowNew_6
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 806
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb617d9c9f96cca60800000000000000
+      internalID: 7695642384823424702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: House2SnowNew_7
+      rect:
+        serializedVersion: 2
+        x: 1509
+        y: 802
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30565f8bcec73ef70800000000000000
+      internalID: 9215346618687382787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: House2SnowNew_8
+      rect:
+        serializedVersion: 2
+        x: 1452
+        y: 747
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 457725f4d94fac970800000000000000
+      internalID: 8776095780362680148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: House2SnowNew_9
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 678
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cae2609c7a7e49c0800000000000000
+      internalID: -3941077948485670207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: House2SnowNew_10
+      rect:
+        serializedVersion: 2
+        x: 1484
+        y: 674
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fea30d7ae72ce56f0800000000000000
+      internalID: -693903443331368209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: House2SnowNew_11
+      rect:
+        serializedVersion: 2
+        x: 1476
+        y: 406
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05489cd85e7357c10800000000000000
+      internalID: 2050606664402961488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: House2SnowNew_12
+      rect:
+        serializedVersion: 2
+        x: 1477
+        y: 239
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 573abd238ad5bc740800000000000000
+      internalID: 5173331573954290549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: House2SnowNew_13
+      rect:
+        serializedVersion: 2
+        x: 1502
+        y: 222
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e4e670316c086940800000000000000
+      internalID: 5289491373911106790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: House2SnowNew_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 22
+        width: 50
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae9d8f8a1869591a0800000000000000
+      internalID: -6803366178443437590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: House2SnowNew_15
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 24
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7552593de8e616c0800000000000000
+      internalID: -4172891899145595523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: House2SnowNew_16
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 0
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22c0378cb6ad64110800000000000000
+      internalID: 1244922503473859618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      House2SnowNew_0: -8490147948562169747
+      House2SnowNew_1: 4516044150611127087
+      House2SnowNew_10: -693903443331368209
+      House2SnowNew_11: 2050606664402961488
+      House2SnowNew_12: 5173331573954290549
+      House2SnowNew_13: 5289491373911106790
+      House2SnowNew_14: -6803366178443437590
+      House2SnowNew_15: -4172891899145595523
+      House2SnowNew_16: 1244922503473859618
+      House2SnowNew_2: -8226359014841697891
+      House2SnowNew_3: 1239317532988374188
+      House2SnowNew_4: -6122824344765213319
+      House2SnowNew_5: 7621706398239235812
+      House2SnowNew_6: 7695642384823424702
+      House2SnowNew_7: 9215346618687382787
+      House2SnowNew_8: 8776095780362680148
+      House2SnowNew_9: -3941077948485670207
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
